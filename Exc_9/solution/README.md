@@ -130,6 +130,6 @@ RESULT: fast · scales · fresh · correct · new questions answered
 
 ![stats](ui-stats.png)
 
-![plan](ui-plan.png)
+![plan](UI-Plan.png)
 
-![segment](ui-segment.png)
+![segment](UI-Segments.png)
